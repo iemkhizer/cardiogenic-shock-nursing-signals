@@ -1,3 +1,34 @@
+# ===== MIMIC-IV: never commit patient data (PhysioNet DUA) =====
+# Data files
+*.parquet
+*.csv
+*.csv.gz
+*.feather
+*.pkl
+*.pickle
+*.h5
+cshock_export/
+data/
+
+# Trained models (PhysioNet treats models from MIMIC as sensitive)
+models/
+*.joblib
+
+# R session files (.RData can hold downloaded tables)
+.RData
+.Rhistory
+.Rproj.user/
+
+# Cloud credentials
+*credentials*.json
+*service-account*.json
+.Renviron
+
+# MLflow runs (artifacts can contain data samples)
+mlruns/
+mlartifacts/
+# ===============================================================
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
