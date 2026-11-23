@@ -54,7 +54,8 @@ LEFT JOIN cardsurg cs                                ON cs.hadm_id   = c.hadm_id
 WHERE (dx.dx_ami = 1 OR dx.dx_hf = 1)
   AND p.anchor_age + (EXTRACT(YEAR FROM c.intime) - p.anchor_year) >= 18;
 
-SELECT COUNT(*) AS n_stays, COUNT(DISTINCT subject_id) AS n_patients,
+SELECT COUNT(*) AS n_stays, COUNT(DISTINCT stay_id) AS n_unique_stays,
+       COUNT(DISTINCT subject_id) AS n_patients,
        SUM(dx_ami) AS n_ami, SUM(dx_hf) AS n_hf, SUM(cardsurg_flag) AS n_cardsurg
 FROM `cshock.cohort`;
 
