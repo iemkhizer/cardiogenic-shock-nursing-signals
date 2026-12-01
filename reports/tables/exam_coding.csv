@@ -1,0 +1,79 @@
+exam_group,text,code
+cap_refill,Normal <3 Seconds,0
+cap_refill,Abnormal >3 Seconds,1
+edema,None,0
+edema,Ascites,1
+edema,Both Arms,1
+edema,Both Hands,1
+edema,Both Legs,1
+edema,Coccyx,1
+edema,Facial,1
+edema,General,1
+edema,Left Arm,1
+edema,Left Hand,1
+edema,Left Leg,1
+edema,Pedal,1
+edema,Perineal,1
+edema,Periorbital,1
+edema,Right Arm,1
+edema,Right Hand,1
+edema,Right Leg,1
+edema,Scrotal,1
+lung,Absent,0
+lung,Bronchial,0
+lung,Clear,0
+lung,Diminished,0
+lung,Exp Wheeze,0
+lung,Ins/Exp Wheeze,0
+lung,Insp Wheeze,0
+lung,Insp/Exp Wheeze,0
+lung,Pleural friction,0
+lung,Pleural fricton,0
+lung,Rhonchi,0
+lung,Stridor,0
+lung,Tubular,0
+lung,Crackles,1
+orientation,Oriented x3,0
+orientation,Oriented x2,1
+orientation,Oriented x1,2
+orientation,Disoriented,3
+orientation,Unable to Assess,
+pulse_dp,Easily Palpable,0
+pulse_dp,Strong/Palpable,0
+pulse_dp,Difficult to Palpate,1
+pulse_dp,Weak Palpable,1
+pulse_dp,Doppler,2
+pulse_dp,Absent,3
+pulse_dp,Not Applicable,
+pulse_pt,Easily Palpable,0
+pulse_pt,Strong/Palpable,0
+pulse_pt,Difficult to Palpate,1
+pulse_pt,Weak Palpable,1
+pulse_pt,Doppler,2
+pulse_pt,Absent,3
+pulse_pt,Not Applicable,
+pulse_radial,Easily Palpable,0
+pulse_radial,Strong/Palpable,0
+pulse_radial,Difficult to Palpate,1
+pulse_radial,Weak Palpable,1
+pulse_radial,Doppler,2
+pulse_radial,Absent,3
+pulse_radial,Not Applicable,
+skin_color,Bronze,0
+skin_color,Flushed,0
+skin_color,Jaundiced,0
+skin_color,Normal for Race,0
+skin_color,Pale,1
+skin_color,Ashen,2
+skin_color,Dusky,2
+skin_color,Cyanotic,3
+skin_color,Mottled,3
+skin_condition,Dry,0
+skin_condition,Moist,0
+skin_condition,Clammy,1
+skin_condition,Diaphoretic,1
+skin_condition,N/A,
+skin_temp,Hot,0
+skin_temp,Warm,0
+skin_temp,Cool,1
+skin_temp,Cold,2
