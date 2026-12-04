@@ -1,0 +1,5 @@
+model,threshold,recall_hours,precision,alarm_hours_per_pday,new_alarms_per_pday,shock_stays_caught,nonshock_stays_alarmed
+A,0.001,0.8001,0.0153,7.3404,1.0456,0.9022,0.8566
+B,0.001,0.8001,0.0163,6.8704,0.9875,0.9106,0.8265
+C,0.001,0.8001,0.0156,7.1685,1.1391,0.9302,0.8589
+D,0.001,0.8001,0.0159,7.0317,1.0854,0.8994,0.8519
