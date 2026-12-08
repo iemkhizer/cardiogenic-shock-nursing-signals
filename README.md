@@ -35,6 +35,11 @@ Run them in this order. Each notebook starts with what it does and why, and ends
 | `05_evaluation` | Bootstrap confidence intervals, precision-recall curves, alarm burden, lead time, SHAP and sensitivity checks |
 
 ## What I found
+
+![Precision-recall curves of models A-D (LightGBM) for 6, 12 and 24 hours](reports/figures/pr_curves_lgb_by_horizon.png)
+
+*Precision-recall curves of models A-D (LightGBM) for 6, 12 and 24 hours ahead. The dashed line is the base rate, the precision of random alarms.*
+
 At 6 hours, adding the nurse's signals did not improve the forecast beyond chance. The models with the bedside exam, surveillance or both were a little better than the baseline at every horizon and with both algorithms, but the gains were small and every confidence interval included zero. At a threshold that catches most shock hours, the models also gave far too many false alarms for use at the bedside.
 
 ## Reproducibility
@@ -54,7 +59,7 @@ At 6 hours, adding the nurse's signals did not improve the forecast beyond chanc
 - `notebooks/`: the analysis, 00 to 05
 
 ## Data and privacy
-**No patient data is stored in this repository.** Raw data lives in `~/mimic/cshock_export/` and patient-level working files (grid, features, predictions) in `~/mimic/work/`, both outside the repo. The result tables and figures that the notebooks write to `reports/` stay on the local machine and are not part of this repository. Notebook outputs are removed on commit with `nbstripout`.
+**No patient data is stored in this repository.** Raw data lives in `~/mimic/cshock_export/` and patient-level working files (grid, features, predictions) in `~/mimic/work/`, both outside the repo. The result tables and figures that the notebooks write to `reports/` stay on the local machine and are not part of this repository, except the precision-recall figure above. Notebook outputs are removed on commit with `nbstripout`.
 
 ## How to run
 1. Get PhysioNet credentialed access to MIMIC-IV v3.1 on BigQuery.
