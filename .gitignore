@@ -252,3 +252,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# results stay local, not on GitHub
+reports/tables/
+reports/figures/
+DOCUMENTATION_OF_MINI_PROJECT_DS.*
+docs/img/

@@ -1,9 +1,0 @@
-step_no,step,n_stays
-1,"Start: CCU, AMI or HF, age >= 18, LOS >= 1 day",6354
-2,Cardiac surgery before/during CCU stay excluded,6017
-3,First remaining stay per patient,5057
-4,ICD-coded shock on arrival (onset < 4 h) excluded,4412
-5,Final: ICD-coded shock without rule onset excluded,4214
-6,Final: shock (positive),358
-7,Final: no shock (negative),3856
-8,Final: flagged prophylactic IABP/Impella,152
